@@ -232,5 +232,5 @@ The following were confirmed:
 
 ## Demo Video
 
-YouTube Demo Video: **[Add the Unlisted YouTube video URL here]**
+YouTube Demo Video: https://drive.google.com/file/d/1FsynEXHMWE1EESNEjqDBHM_xa8MD_8PV/view?usp=sharing
 
